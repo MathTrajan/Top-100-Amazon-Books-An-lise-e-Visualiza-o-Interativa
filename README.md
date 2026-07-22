@@ -1,63 +1,67 @@
-# 📚 Top 100 Amazon Books — Análise e Visualização Interativa
+<div align="center">
 
-Este repositório apresenta um aplicativo web interativo desenvolvido com **Streamlit** por **Matheus Trajano** para explorar dados de livros da Amazon, suas avaliações e informações relevantes.
+# 📚 Top 100 Amazon Books — Insights Interativos
 
-O projeto foi construído para facilitar a análise e visualização dos 100 livros mais populares, oferecendo uma interface simples e dinâmica para consulta e entendimento dos dados.
+Aplicação web interativa para explorar os 100 livros mais populares da Amazon, suas avaliações e métricas, com visualizações dinâmicas.
 
----
+![Python](https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 
-### 🚀 Demonstração Local
-
-Para executar o app localmente, siga as instruções na seção "Como instalar e rodar localmente".
-
----
-
-### ✨ Funcionalidades Principais
-
-- **Seleção de livros:** escolha o livro pelo menu lateral para visualizar detalhes e avaliações.  
-- **Detalhes do livro:** preço, gênero, avaliação média e ano de publicação.  
-- **Visualização das avaliações:** título e descrição das reviews feitas por leitores.  
-- **Filtros dinâmicos:** possibilidade de filtrar livros por faixa de preço (em outras versões).  
+</div>
 
 ---
 
-### 🛠️ Tecnologias Utilizadas
+## Visão geral
 
-- **Python 3.x**  
-- **Streamlit:** framework para criação de interfaces web interativas.  
-- **Pandas:** manipulação e análise de dados tabulares.  
-- **Plotly Express (opcional):** gráficos dinâmicos e interativos.  
+Painel de análise de dados construído com **Streamlit** para explorar um dataset dos 100 livros em alta na Amazon e as avaliações de clientes. A interface (multipágina) permite navegar pelos livros, inspecionar detalhes e ler as reviews, com gráficos interativos gerados por Plotly a partir dos dados tratados com Pandas.
 
----
+## Funcionalidades
 
-### 💻 Como instalar e rodar localmente
+- **Exploração dos livros** — preço, gênero, avaliação média e ano de publicação
+- **Avaliações de clientes** — título e conteúdo das reviews por livro (página `Book_Reviews`)
+- **Visualizações interativas** — distribuição por gênero e faixa de preço com Plotly
+- **Filtros dinâmicos** — recorte dos livros por atributos como faixa de preço
 
-1. Clone este repositório:
-   ```bash
-   git clone https://github.com/MathTrajan/Top-100-Amazon-Books-An-lise-e-Visualiza-o-Interativa.git
-   cd Top-100-Amazon-Books-An-lise-e-Visualiza-o-Interativa
-2. Instale as dependências necessárias:
-   ```bash
-   pip install streamlit pandas plotly
-3. Execute o app Streamlit:
-   ```bash
-   streamlit run pages/Book_Reviews.py
+## Stack
 
-📁 Estrutura do Projeto
-pages/Book_Reviews.py
-Script principal do app que carrega os dados, faz o filtro dos livros e exibe as avaliações.
+| Camada | Tecnologia |
+|---|---|
+| Linguagem | Python 3 |
+| App / UI | Streamlit (multipágina) |
+| Dados | Pandas |
+| Gráficos | Plotly Express |
+| Fonte | CSVs em `dataset/` |
+
+## Estrutura
+
+```text
+Top100.py                 # página principal do app Streamlit
+pages/
+└─ Book_Reviews.py        # página de avaliações (multipage)
+Runner.py                 # launcher (streamlit run Top100.py)
 dataset/
-Contém os arquivos CSV usados para análise:
-customer reviews.csv
-Top-100 Trending Books.csv
+├─ Top-100 Trending Books.csv
+└─ customer reviews.csv
+```
 
-🤝 Contribuição
-Contribuições são bem-vindas!
-Sinta-se à vontade para abrir issues para reportar problemas ou sugerir melhorias, assim como enviar pull requests.
+## Como rodar
 
-### 📩 Contato
+```bash
+git clone https://github.com/MathTrajan/Top-100-Amazon-Books-Insights-Interativos.git
+cd Top-100-Amazon-Books-Insights-Interativos
 
-Desenvolvido por **Matheus Trajano**  
-[💼 LinkedIn](https://www.linkedin.com/in/matheus-trajano-5179a7378) | [✉️ E-mail](mailto:matheustrajano454@gmail.com)
+pip install streamlit pandas plotly
+streamlit run Top100.py
+```
 
+O app abre em **http://localhost:8501**. As demais páginas (ex.: *Book Reviews*) aparecem automaticamente na barra lateral.
 
+---
+
+<div align="center">
+
+Desenvolvido por **Matheus Trajano** · [LinkedIn](https://www.linkedin.com/in/matheus-trajano-5179a7378/)
+
+</div>
