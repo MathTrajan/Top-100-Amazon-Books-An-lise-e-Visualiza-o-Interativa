@@ -4,6 +4,8 @@
 
 Aplicação web interativa para explorar os 100 livros mais populares da Amazon, suas avaliações e métricas, com visualizações dinâmicas.
 
+![Status](https://img.shields.io/badge/status-acadêmico-6E6E6E?style=flat-square)
+
 ![Python](https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
